@@ -1,1 +1,1 @@
-We'll be building this out in the near future; for now, see the Tutorials page for a few links on how to set up and use Open Source Tripwire
+We'll be building this out in the near future; for now, see the [Tutorials](https://github.com/Tripwire/tripwire-open-source/wiki/Tutorials) page for a few links on how to set up and use Open Source Tripwire
