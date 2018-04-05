@@ -1,1 +1,1 @@
-We'll be building this out in the near future; for now, see the [Tutorials](https://github.com/Tripwire/tripwire-open-source/wiki/Tutorials) page for a few links on how to set up and use Open Source Tripwire
+The project [README.md](https://github.com/Tripwire/tripwire-open-source/blob/master/README.md) now includes details on how to build and set up OST.  The [Tutorials](https://github.com/Tripwire/tripwire-open-source/wiki/Tutorials) page includes other similar links from around the net, including a few non-English resources.
